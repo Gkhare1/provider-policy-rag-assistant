@@ -1,6 +1,6 @@
 # Provider Data Stewardship Standard
 
-*Khare Health (fictional organization). Owner: Data Governance Council. Version 1.4.*
+*WestBrook Health (fictional organization). Owner: Data Governance Council. Version 1.4.*
 
 ## Purpose
 This standard defines ownership, survivorship rules and quality expectations for provider data shared across systems.
