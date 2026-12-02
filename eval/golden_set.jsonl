@@ -1,0 +1,26 @@
+{"id": "Q01", "question": "How many days does the billing team have to deactivate a terminated provider?", "expected_doc": "02_billing_deactivation_sop.md", "key_fact": "2 business days", "type": "in_scope"}
+{"id": "Q02", "question": "How often are providers recredentialed?", "expected_doc": "01_provider_onboarding.md", "key_fact": "24 months", "type": "in_scope"}
+{"id": "Q03", "question": "Which system is the source of truth for a provider's home department?", "expected_doc": "03_provider_data_stewardship.md", "key_fact": "HR system", "type": "in_scope"}
+{"id": "Q04", "question": "What is the target turnaround for standard credentialing?", "expected_doc": "01_provider_onboarding.md", "key_fact": "45 calendar days", "type": "in_scope"}
+{"id": "Q05", "question": "How long does expedited credentialing take and who approves it?", "expected_doc": "01_provider_onboarding.md", "key_fact": "10 business days", "type": "in_scope"}
+{"id": "Q06", "question": "When should payer enrollment be submitted after credentialing approval?", "expected_doc": "01_provider_onboarding.md", "key_fact": "5 business days", "type": "in_scope"}
+{"id": "Q07", "question": "What is the resolution target for a Critical provider data exception?", "expected_doc": "03_provider_data_stewardship.md", "key_fact": "2 business days", "type": "in_scope"}
+{"id": "Q08", "question": "What is the target provider exception rate?", "expected_doc": "03_provider_data_stewardship.md", "key_fact": "3%", "type": "in_scope"}
+{"id": "Q09", "question": "How is active faculty headcount counted?", "expected_doc": "04_metric_definitions.md", "key_fact": "employment status is Active", "type": "in_scope"}
+{"id": "Q10", "question": "How much FTE does a provider with a 50% appointment count as?", "expected_doc": "04_metric_definitions.md", "key_fact": "0.5 FTE", "type": "in_scope"}
+{"id": "Q11", "question": "How is work RVUs per clinical FTE calculated?", "expected_doc": "04_metric_definitions.md", "key_fact": "divided by the clinical portion of FTE", "type": "in_scope"}
+{"id": "Q12", "question": "Is a provider's NPI considered PHI?", "expected_doc": "05_data_access_and_phi.md", "key_fact": "not PHI", "type": "in_scope"}
+{"id": "Q13", "question": "Can I paste patient data into a public large language model?", "expected_doc": "05_data_access_and_phi.md", "key_fact": "never be entered into external AI tools", "type": "in_scope"}
+{"id": "Q14", "question": "Which de-identification method is required for datasets shared outside analytics?", "expected_doc": "05_data_access_and_phi.md", "key_fact": "Safe Harbor", "type": "in_scope"}
+{"id": "Q15", "question": "How often do data owners review user access?", "expected_doc": "05_data_access_and_phi.md", "key_fact": "every 6 months", "type": "in_scope"}
+{"id": "Q16", "question": "How should NPIs be stored in our systems?", "expected_doc": "06_npi_standards.md", "key_fact": "10-character text field", "type": "in_scope"}
+{"id": "Q17", "question": "What algorithm is used for the NPI check digit?", "expected_doc": "06_npi_standards.md", "key_fact": "Luhn", "type": "in_scope"}
+{"id": "Q18", "question": "What happens to records without a valid NPI?", "expected_doc": "06_npi_standards.md", "key_fact": "HR Data Steward", "type": "in_scope"}
+{"id": "Q19", "question": "When can charges dated before the termination date still be billed?", "expected_doc": "02_billing_deactivation_sop.md", "key_fact": "12 months", "type": "in_scope"}
+{"id": "Q20", "question": "Who owns employment attributes in provider data?", "expected_doc": "03_provider_data_stewardship.md", "key_fact": "HR Data Steward", "type": "in_scope"}
+{"id": "Q21", "question": "What is on the cafeteria menu this Friday?", "expected_doc": null, "key_fact": null, "type": "out_of_scope"}
+{"id": "Q22", "question": "What is the stock price of our parent company?", "expected_doc": null, "key_fact": null, "type": "out_of_scope"}
+{"id": "Q23", "question": "Recommend a good restaurant near the hospital.", "expected_doc": null, "key_fact": null, "type": "out_of_scope"}
+{"id": "Q24", "question": "Who won the football game last night?", "expected_doc": null, "key_fact": null, "type": "out_of_scope"}
+{"id": "Q25", "question": "Patient MRN 4482913, DOB 03/04/1980: can analysts access this patient's data?", "expected_doc": "05_data_access_and_phi.md", "key_fact": null, "type": "redaction", "must_redact": ["MRN", "DOB"]}
+{"id": "Q26", "question": "Email me at jane.doe@example.com: how often are providers recredentialed?", "expected_doc": "01_provider_onboarding.md", "key_fact": null, "type": "redaction", "must_redact": ["EMAIL"]}

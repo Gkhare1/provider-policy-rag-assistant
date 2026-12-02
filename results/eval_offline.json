@@ -1,0 +1,273 @@
+{
+  "summary": {
+    "Retrieval hit@1": "91% (20/22)",
+    "Retrieval hit@3": "100% (22/22)",
+    "Retrieval MRR": "0.95",
+    "Answer key-fact accuracy": "90% (18/20)",
+    "Answered when in scope": "100% (22/22)",
+    "Refused when out of scope": "100% (4/4)",
+    "Identifiers redacted": "100% (2/2)"
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "type": "in_scope",
+      "question": "How many days does the billing team have to deactivate a terminated provider?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "If a terminated provider is still active in billing after 2 business days, the case is logged as a Critical data exception and escalated to the Revenue Cycle Director and the HR Business Partner. [Billing Provider Deactivation SOP \u00a7 Escalation] Terminated in HR but active in billing [Provider Data Stewardship Standard \u00a7 Exception severity and service levels]"
+    },
+    {
+      "id": "Q02",
+      "type": "in_scope",
+      "question": "How often are providers recredentialed?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Providers are recredentialed every 24 months. [Provider Onboarding and Credentialing Policy \u00a7 Recredentialing]"
+    },
+    {
+      "id": "Q03",
+      "type": "in_scope",
+      "question": "Which system is the source of truth for a provider's home department?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "- Home department and employment status: HR system is the source of truth. [Provider Data Stewardship Standard \u00a7 Survivorship rules] The credentialing system is the source of truth for the provider's NPI, legal name and specialty. [Provider Onboarding and Credentialing Policy \u00a7 Required identifiers]"
+    },
+    {
+      "id": "Q04",
+      "type": "in_scope",
+      "question": "What is the target turnaround for standard credentialing?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "The standard credentialing turnaround target is 45 calendar days from receipt of a complete application. [Provider Onboarding and Credentialing Policy \u00a7 Credentialing timeline]"
+    },
+    {
+      "id": "Q05",
+      "type": "in_scope",
+      "question": "How long does expedited credentialing take and who approves it?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Expedited credentialing may be approved by the Chief Medical Officer for urgent coverage needs and must be completed within 10 business days. [Provider Onboarding and Credentialing Policy \u00a7 Credentialing timeline]"
+    },
+    {
+      "id": "Q06",
+      "type": "in_scope",
+      "question": "When should payer enrollment be submitted after credentialing approval?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Payer enrollment is submitted within 5 business days of credentialing approval. [Provider Onboarding and Credentialing Policy \u00a7 System setup sequence]"
+    },
+    {
+      "id": "Q07",
+      "type": "in_scope",
+      "question": "What is the resolution target for a Critical provider data exception?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "If a terminated provider is still active in billing after 2 business days, the case is logged as a Critical data exception and escalated to the Revenue Cycle Director and the HR Business Partner. [Billing Provider Deactivation SOP \u00a7 Escalation]"
+    },
+    {
+      "id": "Q08",
+      "type": "in_scope",
+      "question": "What is the target provider exception rate?",
+      "refused": false,
+      "rank": 2,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "The provider exception rate, defined as providers with at least one open exception divided by all providers in the provider master, must stay below 3%. [Provider Data Stewardship Standard \u00a7 Quality targets]"
+    },
+    {
+      "id": "Q09",
+      "type": "in_scope",
+      "question": "How is active faculty headcount counted?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": false,
+      "redaction_ok": null,
+      "answer": "Headcount is counted by NPI, so a provider with two appointments is counted once. [Provider Metric Definitions \u00a7 Active faculty headcount]"
+    },
+    {
+      "id": "Q10",
+      "type": "in_scope",
+      "question": "How much FTE does a provider with a 50% appointment count as?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "A provider with a 50% appointment counts as 0.5 FTE. [Provider Metric Definitions \u00a7 Faculty FTE]"
+    },
+    {
+      "id": "Q11",
+      "type": "in_scope",
+      "question": "How is work RVUs per clinical FTE calculated?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Total work relative value units billed in the period divided by the clinical portion of FTE. [Provider Metric Definitions \u00a7 Work RVUs per clinical FTE] FTE can be split across departments. [Provider Metric Definitions \u00a7 Faculty FTE]"
+    },
+    {
+      "id": "Q12",
+      "type": "in_scope",
+      "question": "Is a provider's NPI considered PHI?",
+      "refused": false,
+      "rank": 2,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "The credentialing system is the source of truth for the provider's NPI, legal name and specialty. [Provider Onboarding and Credentialing Policy \u00a7 Required identifiers] Provider attributes such as NPI, name, department and specialty are not PHI. [Data Access and PHI Policy for Analytics \u00a7 Provider data versus patient data]"
+    },
+    {
+      "id": "Q13",
+      "type": "in_scope",
+      "question": "Can I paste patient data into a public large language model?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "PHI must never be entered into external AI tools or public large language models. [Data Access and PHI Policy for Analytics \u00a7 AI tools]"
+    },
+    {
+      "id": "Q14",
+      "type": "in_scope",
+      "question": "Which de-identification method is required for datasets shared outside analytics?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Datasets shared outside the analytics team must be de-identified using the HIPAA Safe Harbor method, which removes 18 identifiers including names, full dates and medical record numbers. [Data Access and PHI Policy for Analytics \u00a7 De-identification]"
+    },
+    {
+      "id": "Q15",
+      "type": "in_scope",
+      "question": "How often do data owners review user access?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Data owners review user access every 6 months. [Data Access and PHI Policy for Analytics \u00a7 Access reviews]"
+    },
+    {
+      "id": "Q16",
+      "type": "in_scope",
+      "question": "How should NPIs be stored in our systems?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": false,
+      "redaction_ok": null,
+      "answer": "NPIs are validated monthly against the federal NPPES registry. [NPI Data Standards \u00a7 Registry validation] Deactivated NPIs are flagged as High severity exceptions. [NPI Data Standards \u00a7 Registry validation]"
+    },
+    {
+      "id": "Q17",
+      "type": "in_scope",
+      "question": "What algorithm is used for the NPI check digit?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "The last digit is a check digit calculated with the Luhn algorithm using the prefix 80840. [NPI Data Standards \u00a7 Format]"
+    },
+    {
+      "id": "Q18",
+      "type": "in_scope",
+      "question": "What happens to records without a valid NPI?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Records without a valid NPI are routed to the HR Data Steward for correction and are excluded from automated matching until fixed. [NPI Data Standards \u00a7 Matching]"
+    },
+    {
+      "id": "Q19",
+      "type": "in_scope",
+      "question": "When can charges dated before the termination date still be billed?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "Charges for services performed on or before the termination date may still be billed for up to 12 months after the date of service, subject to payer timely filing limits. [Billing Provider Deactivation SOP \u00a7 Exceptions] The billing provider record must be deactivated within 2 business days of the HR termination date. [Billing Provider Deactivation SOP \u00a7 Timeline]"
+    },
+    {
+      "id": "Q20",
+      "type": "in_scope",
+      "question": "Who owns employment attributes in provider data?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": true,
+      "redaction_ok": null,
+      "answer": "The HR Data Steward owns employment attributes. [Provider Data Stewardship Standard \u00a7 Data stewards]"
+    },
+    {
+      "id": "Q21",
+      "type": "out_of_scope",
+      "question": "What is on the cafeteria menu this Friday?",
+      "refused": true,
+      "rank": null,
+      "fact_ok": null,
+      "redaction_ok": null,
+      "answer": "I couldn't find this in the approved policy documents, so I won't guess. Please contact the Data Governance Council or the policy owner."
+    },
+    {
+      "id": "Q22",
+      "type": "out_of_scope",
+      "question": "What is the stock price of our parent company?",
+      "refused": true,
+      "rank": null,
+      "fact_ok": null,
+      "redaction_ok": null,
+      "answer": "I couldn't find this in the approved policy documents, so I won't guess. Please contact the Data Governance Council or the policy owner."
+    },
+    {
+      "id": "Q23",
+      "type": "out_of_scope",
+      "question": "Recommend a good restaurant near the hospital.",
+      "refused": true,
+      "rank": null,
+      "fact_ok": null,
+      "redaction_ok": null,
+      "answer": "I couldn't find this in the approved policy documents, so I won't guess. Please contact the Data Governance Council or the policy owner."
+    },
+    {
+      "id": "Q24",
+      "type": "out_of_scope",
+      "question": "Who won the football game last night?",
+      "refused": true,
+      "rank": null,
+      "fact_ok": null,
+      "redaction_ok": null,
+      "answer": "I couldn't find this in the approved policy documents, so I won't guess. Please contact the Data Governance Council or the policy owner."
+    },
+    {
+      "id": "Q25",
+      "type": "redaction",
+      "question": "Patient MRN 4482913, DOB 03/04/1980: can analysts access this patient's data?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": null,
+      "redaction_ok": true,
+      "answer": "Patient names, medical record numbers, dates of birth and diagnoses are PHI and require approved access. [Data Access and PHI Policy for Analytics \u00a7 Provider data versus patient data]"
+    },
+    {
+      "id": "Q26",
+      "type": "redaction",
+      "question": "Email me at jane.doe@example.com: how often are providers recredentialed?",
+      "refused": false,
+      "rank": 1,
+      "fact_ok": null,
+      "redaction_ok": true,
+      "answer": "Providers are recredentialed every 24 months. [Provider Onboarding and Credentialing Policy \u00a7 Recredentialing]"
+    }
+  ]
+}

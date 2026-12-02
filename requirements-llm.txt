@@ -1,0 +1,9 @@
+-r requirements.txt
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-anthropic
+# langchain-openai        # uncomment to use LLM_PROVIDER=openai
+sentence-transformers
+faiss-cpu
